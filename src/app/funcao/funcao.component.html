@@ -1,0 +1,22 @@
+<html>
+<body>
+
+    <div>
+        <h1>CALCULADORA</h1>
+        <p>informe os dois valores e clique na operação</p>
+        <P>VALOR 1</P>
+        <input type="number" name="valor1" [(ngModel)]="valor1">
+        <P>VALOR 2</P>
+        <input type="number" name="valor2" [(ngModel)]="valor2">
+        <br><br>
+        <button (click)="somar()">SOMAR</button>
+        <BUtton (click)="subtrair()">SUBTRAIR</BUtton>
+        <BUtton (click)="multiplicar()">MULTIPLICAR</BUtton>
+        <BUtton (click)="dividir()">DIVIDIR</BUtton>
+
+
+        <h2>RESULTADO: {{valorResultado}}</h2>
+    </div>
+
+</body>
+</html>
